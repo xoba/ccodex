@@ -1,1 +1,1 @@
-Monitors Codex quota, usage, and reset status
+Monitor Codex quota and resets from the terminal
